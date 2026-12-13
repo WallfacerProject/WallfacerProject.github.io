@@ -45,11 +45,13 @@ I also enjoy a good puzzle. Here's one I found fun:
 
 <details>
   <summary>Solution</summary>
-  <p>Part of Oregon observes Mountain Time, and part of Florida observes Central Time. During the fall daylight saving time change, there is an hour when their clocks agree: Florida's Central Time region has turned its clocks back, but Oregon's Mountain Time region has not yet done so.</p>
+  <p>Part of Oregon observes Mountain Time, and part of Florida observes Central Time. The map below shows the time zones of the contiguous United States. During the fall daylight saving time change, there is an hour when their clocks agree: Florida's Central Time region has turned its clocks back, but Oregon's Mountain Time region has not yet done so.</p>
   <p>For example, consider a call from Ontario, Oregon, to Niceville, Florida, on the night daylight saving time ends. When it is 1:59 a.m. for the Floridian, it is 12:59 a.m. for the Oregonian. A call one minute later, when daylight saving ends for the Floridian, would be made at 1:00 a.m. local time for both people.</p>
   <figure>
-    <img src="{{ '/assets/img/us-time-zones.png' | relative_url }}" alt="Map of United States time zones showing the Mountain Time portion of eastern Oregon and the Central Time portion of the Florida Panhandle." loading="lazy" width="2000" height="1800" style="max-width: 100%; height: auto;">
-    <figcaption>U.S. time zones (standard-time offsets shown). Map: Encyclopaedia Britannica, Inc.</figcaption>
+    <div style="position: relative; width: min(100%, calc(85vh * 20 / 13)); aspect-ratio: 20 / 13; overflow: hidden; margin: 0 auto;">
+      <img src="{{ '/assets/img/us-time-zones.png' | relative_url }}" alt="Map of contiguous United States time zones showing the Mountain Time portion of eastern Oregon and the Central Time portion of the Florida Panhandle." loading="lazy" width="2000" height="1800" style="display: block; width: 100%; max-width: none; height: auto;">
+      <span aria-hidden="true" style="position: absolute; bottom: 0; left: 0; width: 100%; height: 0.3077%; background: #292929; pointer-events: none;"></span>
+    </div>
   </figure>
 </details>
 
