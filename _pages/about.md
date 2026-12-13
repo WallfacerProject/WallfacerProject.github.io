@@ -28,6 +28,33 @@ Outside of research, I enjoy trying new restaurants and cocktail bars. Hit me up
 
 Feel free to reach out! My email is amritpal [surname] [at] nyu [dot] edu.
 
+<div style="margin: 1.5rem 0 3rem;" markdown="1">
+
+<h3 style="font-size: 1.25rem;">A Little Puzzle</h3>
+
+I also enjoy a good puzzle. Here's one I found fun:
+
+<p style="border-left: 2px solid var(--global-divider-color); padding-left: 1rem;">A phone call in the continental United States is made from a West Coast state to an East Coast state, and it's the same time of day at both ends of the call. How is this possible?</p>
+
+<p style="font-size: 0.875rem;"><em>Source: Mathematical Puzzles by Peter Winkler.</em></p>
+
+<details>
+  <summary>Hint</summary>
+  <p>Consider daylight saving time.</p>
+</details>
+
+<details>
+  <summary>Solution</summary>
+  <p>Part of Oregon observes Mountain Time, and part of Florida observes Central Time. During the fall daylight saving time change, there is an hour when their clocks agree: Florida's Central Time region has turned its clocks back, but Oregon's Mountain Time region has not yet done so.</p>
+  <p>For example, consider a call from Ontario, Oregon, to Niceville, Florida, on the night daylight saving time ends. When it is 1:59 a.m. for the Floridian, it is 12:59 a.m. for the Oregonian. A call one minute later, when daylight saving ends for the Floridian, would be made at 1:00 a.m. local time for both people.</p>
+  <figure>
+    <img src="{{ '/assets/img/us-time-zones.png' | relative_url }}" alt="Map of United States time zones showing the Mountain Time portion of eastern Oregon and the Central Time portion of the Florida Panhandle." loading="lazy" width="2000" height="1800" style="max-width: 100%; height: auto;">
+    <figcaption>U.S. time zones (standard-time offsets shown). Map: Encyclopaedia Britannica, Inc.</figcaption>
+  </figure>
+</details>
+
+</div>
+
 {% comment %}
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
