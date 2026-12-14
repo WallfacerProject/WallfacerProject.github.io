@@ -69,6 +69,10 @@
 }
 
 html[data-theme="dark"] {
+  .post-outline {
+    border-color: var(--global-text-color) !important;
+  }
+
   --global-bg-color: #{$grey-color-dark};
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};

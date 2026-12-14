@@ -158,7 +158,7 @@ R_X(t,t)=\sum_{n=1}^{\infty}\lambda_n\phi_n(t)^2.
 </figure>
 
 <p>The variance curve summarizes the contribution of the modes across realizations. It is satisfying to watch Brownian motion unfold, so <a href="#brownian-paths">Figure 3</a> and <a href="#brownian-density">Figure 4</a> step away from the expansion to visualize the process itself.</p>
-<link rel="stylesheet" href="/assets/css/brownian-paths.css?v=8">
+<link rel="stylesheet" href="/assets/css/brownian-paths.css?v=9">
 <div id="brownian-paths">
 <p class="brownian-intro">Choose a path count and press Draw.</p>
 <div class="brownian-controls">

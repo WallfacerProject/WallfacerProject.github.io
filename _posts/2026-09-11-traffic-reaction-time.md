@@ -11,7 +11,7 @@ related_posts: false
 Having grown up in the Bay Area, I have spent an unfortunate amount of time stuck in traffic. This has shaped my current views on cars, driving, and city planning. I might talk about this further in another post, but for now I will leave you with the trailer for the YouTube channel Not Just Bikes: [link](https://www.youtube.com/watch?v=OQE_5MFCekg). It should go without saying that I do not agree with everything he says, though there is certainly a lot I do agree with.
 
 The origin story of the problem I am sharing in this post is that there is a specific, notorious stoplight<d-footnote>Coordinates <a href="https://maps.app.goo.gl/jZYrSzp8RjLZfWwWA">here</a>. Turning left on to E Capitol Expy from Silver Creek Road is a pain. At least it gave me this problem to think about.</d-footnote> that pushed me to think of this on one of my trips back home to San Jose from New York. I had the following question:
-<div style="border: 2px solid black; padding: 10px; width: 100%; max-width: 700px; margin: 20px auto; text-align: center; box-sizing: border-box;">
+<div class="post-outline" style="border: 2px solid black; padding: 10px; width: 100%; max-width: 700px; margin: 20px auto; text-align: center; box-sizing: border-box;">
     How does reaction time affect the number of cars that get through during a green light?
 </div>
 
@@ -111,7 +111,7 @@ Before deriving anything, here is the full speed-capped model in motion, where $
 ### The train benchmark
 
 Let's first consider the idealized scenario where each driver has a perfect reaction time, i.e., $\tau = 0$. Then the cars essentially form a train, accelerating synchronously as soon as the light turns green. How many cars will pass through in this case? It will simply be how far the train travels in $T$ seconds at constant acceleration $a$ divided by the length of each car, rounded down to the nearest integer:
-<div style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
+<div class="post-outline" style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
 \begin{equation}
     N_{\mathrm{train}} = \left\lfloor \frac{a T^2}{2L}\right\rfloor
 \end{equation}
@@ -138,7 +138,7 @@ We want to find the maximal $m$ that satisfies this inequality because its squar
     M(\tau) &= \frac{\sqrt{\frac{2L}{a} +4\tau T} - \sqrt{\frac{2L}{a}}}{2\tau}.
 \end{align}
 Squaring $M(\tau)$ gives the continuous throughput threshold. The first two lines below define this continuous quantity, and the final line rounds it down to obtain the actual integer throughput:
-<div style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
+<div class="post-outline" style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
 \begin{equation}
 \begin{aligned}
     \widetilde{N}(\tau) &= M(\tau)^2\newline
@@ -306,7 +306,7 @@ T_c = n_a\tau+t_a
 
 Let $\widetilde{N}_{\mathrm{cap}}(\tau)$ denote the continuous throughput threshold that satisfies the crossing condition, before applying the floor function. We obtain
 
-<div style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
+<div class="post-outline" style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
 \begin{equation}
 \begin{aligned}
 \widetilde{N}_{\mathrm{cap}}(\tau)&=
@@ -350,7 +350,7 @@ d_{\mathrm{train}}(T)
 &=v_{\max}T-\frac{v_{\max}^2}{2a}.
 \end{align}
 Dividing the distance traveled by $L$ and rounding down gives
-<div style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
+<div class="post-outline" style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
 \begin{equation}
 N_{\mathrm{train,cap}}
 =
@@ -534,7 +534,7 @@ Finally, for a sufficiently long green light, both the car line and the train sp
 N\_{\mathrm{train,cap}} &\sim \frac{v\_{\max}T}{L}.
 \end{align}
 Since the floor function changes each continuous count by less than one, it does not affect the limiting ratio. Consequently, the relative efficiency of the actual integer throughputs satisfies
-<div style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
+<div class="post-outline" style="border: 2px solid black; padding: 10px; width: fit-content; max-width: 100%; margin: 20px auto; text-align: center; box-sizing: border-box;">
 \begin{equation}
 \lim_{T\to\infty}
 \frac{N_{\mathrm{cap}}(\tau)}{N_{\mathrm{train,cap}}}
